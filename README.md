@@ -153,6 +153,10 @@ Table of Contents:
 |`Medmarks v0.1⁠`|[[Website](https://sophont.med/blog/medmarks#introduction)]|-|
 |`HealthBench⁠`|[[Github](https://github.com/medicalsphere/HealthBench)]|`healthbench`, `healthbench_hard`, `healthbench_consensus`, `healthbench_meta`, `healthbench_professional`|
 
+## 5. Biomedical Literature Tools
+
+- [PubMed Biomedical Literature MCP](https://www.mcpstamp.com/free-servers/pubmed-biomedical-literature-mcp/) - Free MCP server for searching PubMed abstracts, PMIDs, and clinical citations from medical AI agents with no API key.
+
 <div align="right">
   <b><a href="#contents">↥ back to top</a></b>
 </div>
