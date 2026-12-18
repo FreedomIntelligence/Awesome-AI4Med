@@ -106,6 +106,7 @@ Table of Contents:
 |`Multilingual-Medical-Corpus`|[[arXiv](https://arxiv.org/abs/2404.07613)]|[[HF](https://huggingface.co/datasets/HiTZ/Multilingual-Medical-Corpus)]|3M|
 |`AI Medical Dataset`|[[arXiv](https://arxiv.org/abs/2404.07613)]|[[HF](https://huggingface.co/datasets/ruslanmv/ai-medical-dataset)]|27,000,000|
 |`AfriMed-QA`|[[Paper](https://aclanthology.org/2025.acl-long.96.pdf)]|[[HF](https://huggingface.co/datasets/intronhealth/afrimedqa_v2)]|15,275|
+|`FDA MAUDE classification benchmark`|-|[[Website](https://gridlinegpu.com/benchmarks/fda-maude)][[Github](https://github.com/GridlineGPU/fda-maude-classification-benchmark)][[HF](https://huggingface.co/datasets/gridlinegpu/fda-maude-classification-benchmark)]|1,800 test + 10,000 train|
 
 
 <div align="right">
