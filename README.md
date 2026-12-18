@@ -54,7 +54,7 @@ Table of Contents:
 
 
 <div align="right">
-  <b><a href="#contents">↥ back to top</a></b>
+  <b><a href="#awesome-ai4med">↥ back to top</a></b>
 </div>
 
 
@@ -67,7 +67,7 @@ Table of Contents:
 |`Lingshu`|[[arXiv](https://arxiv.org/abs/2506.07044)]|[[HF (7B)](https://huggingface.co/lingshu-medical-mllm/Lingshu-7B)][[HF 32B](https://huggingface.co/lingshu-medical-mllm/Lingshu-32B)]|-|-|
 |`LLaVA-Med`|[[arXiv](https://arxiv.org/abs/2306.00890)]|[[HF (7B)](https://huggingface.co/microsoft/llava-med-v1.5-mistral-7b)]|[[Github](https://github.com/microsoft/LLaVA-Med/tree/main/data)]|[[Github](https://github.com/microsoft/LLaVA-Med)]|
 |`BiMediX2`|[[arXiv](https://arxiv.org/abs/2412.07769v2)]|[[HF (8B)](https://huggingface.co/MBZUAI/BiMediX2-8B)][[HF (70B)](https://huggingface.co/MBZUAI/BiMediX2-70B)]|[[Github](https://github.com/microsoft/LLaVA-Med/tree/main/data)]|[[Github](https://github.com/mbzuai-oryx/BiMediX2)]|
-|`Hulu-Med`|[[arXiv](https://arxiv.org/abs/2510.08668)]|[[HF (4B)](https://huggingface.co/ZJU-AI4H/Hulu-Med-4B)][[HF (7B)](https://huggingface.co/ZJU-AI4H/Hulu-Med-7B)][[HF (14B)](https://huggingface.co/ZJU-AI4H/Hulu-Med-14B)][[HF (32B)](https://huggingface.co/ZJU-AI4H/Hulu-Med-32B)]||[[Github](https://github.com/ZJUI-AI4H/Hulu-Med)]|
+|`Hulu-Med`|[[arXiv](https://arxiv.org/abs/2510.08668)]|[[HF (4B)](https://huggingface.co/ZJU-AI4H/Hulu-Med-4B)][[HF (7B)](https://huggingface.co/ZJU-AI4H/Hulu-Med-7B)][[HF (14B)](https://huggingface.co/ZJU-AI4H/Hulu-Med-14B)][[HF (32B)](https://huggingface.co/ZJU-AI4H/Hulu-Med-32B)]|-|[[Github](https://github.com/ZJUI-AI4H/Hulu-Med)]|
 |`HealthGPT`|[[arXiv](https://arxiv.org/abs/2412.07769v2)]|[[HF (3.8B)](https://huggingface.co/lintw/HealthGPT-M3)]|[[HF](https://huggingface.co/datasets/lintw/VL-Health)]|[[Github](https://github.com/DCDmllm/HealthGPT)]|
 |`Med-Flamingo`|[[arXiv](https://arxiv.org/abs/2307.15189)]|[[HF (7B)](https://huggingface.co/med-flamingo/med-flamingo)]|-|[[Github](https://github.com/snap-stanford/med-flamingo)]|
 |`MedGemma`|[[arXiv](https://arxiv.org/abs/2507.05201)]|[[HF (4B)](https://huggingface.co/google/medgemma-4b-it)][[HF (27B)](https://huggingface.co/google/medgemma-27b-it)]|-|[[Github](https://github.com/Google-Health/medgemma)]|
@@ -91,7 +91,7 @@ Table of Contents:
 
 
 <div align="right">
-  <b><a href="#contents">↥ back to top</a></b>
+  <b><a href="#awesome-ai4med">↥ back to top</a></b>
 </div>
 
 ## 3. Datasets
@@ -109,7 +109,7 @@ Table of Contents:
 
 
 <div align="right">
-  <b><a href="#contents">↥ back to top</a></b>
+  <b><a href="#awesome-ai4med">↥ back to top</a></b>
 </div>
 
 ### 3.2 Multimodal
@@ -139,20 +139,20 @@ Table of Contents:
 
 
 <div align="right">
-  <b><a href="#contents">↥ back to top</a></b>
+  <b><a href="#awesome-ai4med">↥ back to top</a></b>
 </div>
 
 ## 4. Benchmarks
 
 |**Evaluation Framework**|**Code**|**Supported Benchmark**|
 |:-|:-:|:-:|
-|`MedEvalKit`|[[Github](https://github.com/alibaba-damo-academy/MedEvalKit)]|**（1）Multimodal：**：`MMMU-Medical-test`, `MMMU-Medical-val`, `PMC_VQA`, `OmniMedVQA`, `IU XRAY`, `MedXpertQA-Multimodal`, `CheXpert Plus`, `MIMIC-CXR`, `VQA-RAD`, `SLAKE`, `PATH-VQA`, `MedFrameQA`；**（2）Text-only：**：`MedQA-USMLE`, `MedMCQA`, `PubMedQA`, `Medbullets-op4`, `Medbullets-op5`, `MedXpertQA-Text`, `SuperGPQA`, `HealthBench`, `CMB`, `CMExam`, `CMMLU`, `MedQA-MCMLE`；|
-|`MedBench`|[[Website](https://medbench.opencompass.org.cn/home)]|**Text-only：**：`Med-Exam`, `MedHC`, `MedMC`, `MedSpeQA`, `MedHG`, `MedDG`, `MedLitQA`, `IMCS-V2-MRG`, `DBMHG`, `CMB-Clin-extended`, `DDx-basic`, `DDx-advanced`, `MedTreat`, `CMeEE`, `CMeIE`, `CHIP-CDEE`, `CHIP-CDN`, `CHIP-CTC`, `SMDoc`, `MedSafety`, `DrugCA`, `CriID`|
+|`MedEvalKit`|[[Github](https://github.com/alibaba-damo-academy/MedEvalKit)]|**(1) Multimodal:** `MMMU-Medical-test`, `MMMU-Medical-val`, `PMC_VQA`, `OmniMedVQA`, `IU XRAY`, `MedXpertQA-Multimodal`, `CheXpert Plus`, `MIMIC-CXR`, `VQA-RAD`, `SLAKE`, `PATH-VQA`, `MedFrameQA`; **(2) Text-only:** `MedQA-USMLE`, `MedMCQA`, `PubMedQA`, `Medbullets-op4`, `Medbullets-op5`, `MedXpertQA-Text`, `SuperGPQA`, `HealthBench`, `CMB`, `CMExam`, `CMMLU`, `MedQA-MCMLE`|
+|`MedBench`|[[Website](https://medbench.opencompass.org.cn/home)]|**Text-only:** `Med-Exam`, `MedHC`, `MedMC`, `MedSpeQA`, `MedHG`, `MedDG`, `MedLitQA`, `IMCS-V2-MRG`, `DBMHG`, `CMB-Clin-extended`, `DDx-basic`, `DDx-advanced`, `MedTreat`, `CMeEE`, `CMeIE`, `CHIP-CDEE`, `CHIP-CDN`, `CHIP-CTC`, `SMDoc`, `MedSafety`, `DrugCA`, `CriID`|
 |`LiveClin`|[[Github](https://github.com/AQ-MedAI/LiveClin)]|-|
-|`Stanford MedHELM⁠`|[[Website](https://crfm.stanford.edu/helm/medhelm/latest/#/leaderboard)]|Holistic Evaluation of Language Models (HELM)|
-|`Medmarks v0.1⁠`|[[Website](https://sophont.med/blog/medmarks#introduction)]|-|
-|`HealthBench⁠`|[[Github](https://github.com/medicalsphere/HealthBench)]|`healthbench`, `healthbench_hard`, `healthbench_consensus`, `healthbench_meta`, `healthbench_professional`|
+|`Stanford MedHELM`|[[Website](https://crfm.stanford.edu/helm/medhelm/latest/#/leaderboard)]|Holistic Evaluation of Language Models (HELM)|
+|`Medmarks v0.1`|[[Website](https://sophont.med/blog/medmarks#introduction)]|-|
+|`HealthBench`|[[Github](https://github.com/medicalsphere/HealthBench)]|`healthbench`, `healthbench_hard`, `healthbench_consensus`, `healthbench_meta`, `healthbench_professional`|
 
 <div align="right">
-  <b><a href="#contents">↥ back to top</a></b>
+  <b><a href="#awesome-ai4med">↥ back to top</a></b>
 </div>
