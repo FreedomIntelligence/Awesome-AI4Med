@@ -152,6 +152,7 @@ Table of Contents:
 |`Stanford MedHELM⁠`|[[Website](https://crfm.stanford.edu/helm/medhelm/latest/#/leaderboard)]|Holistic Evaluation of Language Models (HELM)|
 |`Medmarks v0.1⁠`|[[Website](https://sophont.med/blog/medmarks#introduction)]|-|
 |`HealthBench⁠`|[[Github](https://github.com/medicalsphere/HealthBench)]|`healthbench`, `healthbench_hard`, `healthbench_consensus`, `healthbench_meta`, `healthbench_professional`|
+|`RadAIBench`|[[Website](https://radaibench.org/)] [[Results](https://github.com/markbekhit/radaibench-results)]|**Multimodal Radiology & Dictation:** `OrthoFrac-XR v1`, `ChestX-Det`, `SPIDER`, `SKM-TEA`, `CT-RATE`, `Merlin`, `MR-RATE`, full CT/Brain MRI clinical reports, longitudinal 3D CT priors, and radiology dictation safety|
 
 <div align="right">
   <b><a href="#contents">↥ back to top</a></b>
