@@ -51,6 +51,8 @@ Table of Contents:
 |`Baichuan-M3`|-|[[HF (235B)](https://huggingface.co/baichuan-inc/Baichuan-M3-235B)]|-|-|
 |`MedPsy`|[Blog](https://huggingface.co/blog/qvac/medpsy)|[[HF (1.7B/4B)](https://huggingface.co/collections/qvac/medpsy)]|-|-|
 |`MediPhi`|[[arXiv](https://arxiv.org/abs/2505.10717)]|[[HF (4B)](https://huggingface.co/collections/microsoft/mediphi)]|-|-|
+|`MiniCPM5-2B-Med`|-|[[HF (2.5B)](https://huggingface.co/freedomking/MiniCPM5-2B-Med)]|-|[[Github](https://github.com/FTP2026/MiniCPM5-2B-Med)]|
+|`Spark-X2.5-1.7B-Medical-SFT`|-|[[HF (1.7B)](https://huggingface.co/freedomking/Spark-X2.5-1.7B-Medical-SFT)]|[[HF](https://huggingface.co/datasets/FreedomIntelligence/OnePO-Medical-20K)]|[[Github](https://github.com/FTP2026/Spark-X2.5-1.7B-Medical-SFT)]|
 
 
 <div align="right">
